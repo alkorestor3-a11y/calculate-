@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">حاسبة</string>
+    <string name="history_title">سجل الحسابات</string>
+    <string name="history_empty_title">لا توجد عمليات بعد</string>
+    <string name="history_empty_subtitle">ابدأ بإجراء عملية حسابية لتظهر هنا تلقائياً لسهولة الرجوع إليها أو نسخها.</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="history_cleared">تم مسح السجل</string>
+    <string name="undo">تراجع</string>
+    <string name="result_copied">تم نسخ النتيجة</string>
+    <string name="scientific_mode">علمية</string>
+    <string name="basic_mode">أساسية</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+    <string name="error_divide_by_zero">لا يمكن القسمة على صفر</string>
+    <string name="error_invalid_input">قيمة غير معرّفة</string>
+    <string name="error_syntax">خطأ في الصيغة</string>
+    <string name="error_overflow">الرقم خارج النطاق</string>
+    <string name="cd_history">فتح سجل الحسابات</string>
+    <string name="cd_close_history">إغلاق سجل الحسابات</string>
+    <string name="cd_toggle_theme">تبديل المظهر الفاتح والداكن</string>
+    <string name="cd_toggle_scientific">تبديل الوضع العلمي</string>
+    <string name="cd_copy_result">نسخ النتيجة</string>
+    <string name="cd_backspace">حذف آخر رمز</string>
+    <string name="cd_clear_all">مسح الكل</string>
+    <string name="cd_equals">حساب النتيجة</string>
+    <string name="cd_parentheses">إدراج قوس</string>
+    <string name="cd_percent">نسبة مئوية</string>
+    <string name="cd_plus_minus">تغيير الإشارة</string>
+    <string name="cd_decimal">فاصلة عشرية</string>
+    <string name="cd_toggle_angle">تبديل وحدة الزاوية</string>
+    <string name="cd_toggle_inverse">تبديل الدوال العكسية</string>
+    <string name="tap_to_reuse">اضغط لاستخدام العملية أو النتيجة</string>
+</resources>
